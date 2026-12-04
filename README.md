@@ -10,12 +10,13 @@ archivos de configuración de los simuladores, bancos de prueba y registros orig
 |---|---|
 | [`entrega1/`](entrega1/) | Uso práctico de Arduino: estado del arte, herramientas de simulación y monitoreo de un montaje *blink* con 2 entradas simuladas (Wokwi vs. simavr). |
 | [`entrega2/`](entrega2/) | Recepción de comandos por Bluetooth (HC-05) en un Arduino UNO, enlace serie, simulación en Wokwi y banco automatizado en simavr. Incluye la validación de las hipótesis de la Entrega 1. |
-| [`scripts/`](scripts/) | `compilar_firmware.sh`: compila cualquier sketch con avr-gcc y las mismas opciones del IDE de Arduino (con LTO), para obtener el mismo binario que compila Wokwi. |
+| [`entrega3/`](entrega3/) | Entrega final: Arduino UNO + ESP8266 (ESP-01) por Wi-Fi. Modelo propio del firmware AT compartido por Wokwi y simavr, banco con red TCP/IP real y captura del tráfico. |
+| [`scripts/`](scripts/) | `compilar_firmware.sh`: compila cualquier sketch con avr-gcc y las mismas opciones del IDE de Arduino (con LTO), para obtener el mismo binario que compila Wokwi. Incluye SoftwareSerial cuando el sketch la usa. |
 
 ## Requisitos (Linux, probado en Ubuntu 24.04)
 
 ```bash
-sudo apt install gcc-avr avr-libc simavr libsimavr-dev git python3-pandas python3-matplotlib
+sudo apt install gcc-avr avr-libc simavr libsimavr-dev git python3-pandas python3-matplotlib tcpdump
 ```
 
 El script de compilación descarga [ArduinoCore-avr](https://github.com/arduino/ArduinoCore-avr) la primera vez
