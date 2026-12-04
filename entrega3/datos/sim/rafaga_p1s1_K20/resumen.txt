@@ -1,0 +1,1 @@
+seg=25.0 real=25.00 baud_esp=115200 desvio=1.000 | uart: tx=3385 rx=2192 err_trama=39 | esp: cmds=113 err=0 joins=1 tcp=1 enviados=361 B ipd=121 B | telemetrias=10 registros_ok=10
