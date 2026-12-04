@@ -1,0 +1,713 @@
+{
+ "ss": [
+  {
+   "sentido": "ESP->UNO",
+   "baud": 9600,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 9600,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 9600,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 9600,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 9600,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 9600,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 19200,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 19200,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 19200,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 19200,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 19200,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 19200,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 38400,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 38400,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 38400,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 38400,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 38400,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 38400,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 57600,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 57600,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 57600,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 57600,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 57600,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 57600,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 115200,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 1960,
+   "fuera_de_secuencia": 223,
+   "desbordes": 1,
+   "error_pct": 13.15
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 115200,
+   "desvio": 0.98,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 115200,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 1777,
+   "fuera_de_secuencia": 241,
+   "desbordes": 1,
+   "error_pct": 23.2
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 115200,
+   "desvio": 1.0,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  },
+  {
+   "sentido": "ESP->UNO",
+   "baud": 115200,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 1314,
+   "fuera_de_secuencia": 257,
+   "desbordes": 1,
+   "error_pct": 47.15
+  },
+  {
+   "sentido": "UNO->ESP",
+   "baud": 115200,
+   "desvio": 1.02,
+   "enviados": 2000,
+   "recibidos": 2000,
+   "fuera_de_secuencia": 0,
+   "desbordes": 0,
+   "error_pct": 0.0
+  }
+ ],
+ "baud": [
+  {
+   "baud": 9600,
+   "comandos": 80,
+   "correctas": 80,
+   "perdidos": 0,
+   "telemetrias": 33,
+   "lat_med": 116.7,
+   "lat_p95": 204.7,
+   "t_conexion": 3.963816,
+   "rtt_med": 147.0,
+   "err_trama": 39,
+   "conectado": true
+  },
+  {
+   "baud": 19200,
+   "comandos": 80,
+   "correctas": 80,
+   "perdidos": 0,
+   "telemetrias": 34,
+   "lat_med": 64.9,
+   "lat_p95": 262.6,
+   "t_conexion": 3.799922,
+   "rtt_med": 78.0,
+   "err_trama": 15,
+   "conectado": true
+  },
+  {
+   "baud": 38400,
+   "comandos": 80,
+   "correctas": 80,
+   "perdidos": 0,
+   "telemetrias": 34,
+   "lat_med": 37.7,
+   "lat_p95": 51.2,
+   "t_conexion": 3.71511,
+   "rtt_med": 44.0,
+   "err_trama": 16,
+   "conectado": true
+  },
+  {
+   "baud": 57600,
+   "comandos": 80,
+   "correctas": 80,
+   "perdidos": 0,
+   "telemetrias": 34,
+   "lat_med": 28.9,
+   "lat_p95": 44.0,
+   "t_conexion": 3.684931,
+   "rtt_med": 33.0,
+   "err_trama": 9,
+   "conectado": true
+  },
+  {
+   "baud": 115200,
+   "comandos": 0,
+   "correctas": 0,
+   "perdidos": 0,
+   "telemetrias": 0,
+   "lat_med": null,
+   "lat_p95": null,
+   "t_conexion": null,
+   "rtt_med": null,
+   "err_trama": 0,
+   "conectado": false
+  }
+ ],
+ "estres": [
+  {
+   "var": "p0s0",
+   "semilla": 23,
+   "comandos": 250,
+   "correctas": 236,
+   "perdidos": 14,
+   "inesperadas": 11,
+   "lat_med": 60.6,
+   "lat_p95": 75.5,
+   "cmds_at": 319,
+   "uart_bytes": 24674,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 90.0
+  },
+  {
+   "var": "p0s1",
+   "semilla": 23,
+   "comandos": 250,
+   "correctas": 242,
+   "perdidos": 8,
+   "inesperadas": 0,
+   "lat_med": 67.5,
+   "lat_p95": 79.7,
+   "cmds_at": 314,
+   "uart_bytes": 24371,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 97.0
+  },
+  {
+   "var": "p0s1",
+   "semilla": 31,
+   "comandos": 250,
+   "correctas": 244,
+   "perdidos": 6,
+   "inesperadas": 0,
+   "lat_med": 68.7,
+   "lat_p95": 92.4,
+   "cmds_at": 316,
+   "uart_bytes": 24488,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 98.0
+  },
+  {
+   "var": "p0s1",
+   "semilla": 47,
+   "comandos": 250,
+   "correctas": 241,
+   "perdidos": 9,
+   "inesperadas": 0,
+   "lat_med": 68.1,
+   "lat_p95": 96.5,
+   "cmds_at": 313,
+   "uart_bytes": 24248,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 97.0
+  },
+  {
+   "var": "p1s0",
+   "semilla": 23,
+   "comandos": 250,
+   "correctas": 250,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 108.2,
+   "lat_p95": 402.2,
+   "cmds_at": 886,
+   "uart_bytes": 48021,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 137.0
+  },
+  {
+   "var": "p1s1",
+   "semilla": 23,
+   "comandos": 250,
+   "correctas": 250,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 118.0,
+   "lat_p95": 373.7,
+   "cmds_at": 882,
+   "uart_bytes": 47844,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 148.0
+  },
+  {
+   "var": "p1s1",
+   "semilla": 31,
+   "comandos": 250,
+   "correctas": 250,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 119.0,
+   "lat_p95": 395.8,
+   "cmds_at": 885,
+   "uart_bytes": 47986,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 148.0
+  },
+  {
+   "var": "p1s1",
+   "semilla": 47,
+   "comandos": 250,
+   "correctas": 250,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 119.4,
+   "lat_p95": 365.9,
+   "cmds_at": 888,
+   "uart_bytes": 48139,
+   "tel": 63,
+   "reg_ok": 63,
+   "rtt_med": 148.0
+  }
+ ],
+ "estres_agg": [
+  {
+   "var": "p0s0",
+   "corridas": 1,
+   "comandos": 250,
+   "perdidos": 14,
+   "inesperadas": 11,
+   "lat_med": 60.6,
+   "lat_p95": 75.5,
+   "cmds_at": 319.0,
+   "uart_bytes": 24674.0,
+   "perdida_pct": 5.6
+  },
+  {
+   "var": "p0s1",
+   "corridas": 3,
+   "comandos": 750,
+   "perdidos": 23,
+   "inesperadas": 0,
+   "lat_med": 68.10000000000001,
+   "lat_p95": 89.53333333333335,
+   "cmds_at": 314.3333333333333,
+   "uart_bytes": 24369.0,
+   "perdida_pct": 3.066666666666667
+  },
+  {
+   "var": "p1s0",
+   "corridas": 1,
+   "comandos": 250,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 108.2,
+   "lat_p95": 402.2,
+   "cmds_at": 886.0,
+   "uart_bytes": 48021.0,
+   "perdida_pct": 0.0
+  },
+  {
+   "var": "p1s1",
+   "corridas": 3,
+   "comandos": 750,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "lat_med": 118.8,
+   "lat_p95": 378.4666666666667,
+   "cmds_at": 885.0,
+   "uart_bytes": 47989.666666666664,
+   "perdida_pct": 0.0
+  }
+ ],
+ "rafagas": [
+  {
+   "var": "p0s1",
+   "K": 5,
+   "correctas": 5,
+   "perdidos": 0,
+   "lat_med": 334.4,
+   "lat_p95": 412.5
+  },
+  {
+   "var": "p0s1",
+   "K": 10,
+   "correctas": 10,
+   "perdidos": 0,
+   "lat_med": 592.0,
+   "lat_p95": 831.1
+  },
+  {
+   "var": "p0s1",
+   "K": 20,
+   "correctas": 18,
+   "perdidos": 2,
+   "lat_med": 1427.3,
+   "lat_p95": 1987.4
+  },
+  {
+   "var": "p0s1",
+   "K": 40,
+   "correctas": 19,
+   "perdidos": 21,
+   "lat_med": 998.9,
+   "lat_p95": 1642.8
+  },
+  {
+   "var": "p0s1",
+   "K": 80,
+   "correctas": 20,
+   "perdidos": 60,
+   "lat_med": 1206.2,
+   "lat_p95": 1933.3
+  },
+  {
+   "var": "p1s1",
+   "K": 5,
+   "correctas": 5,
+   "perdidos": 0,
+   "lat_med": 291.1,
+   "lat_p95": 419.1
+  },
+  {
+   "var": "p1s1",
+   "K": 10,
+   "correctas": 10,
+   "perdidos": 0,
+   "lat_med": 598.4,
+   "lat_p95": 886.4
+  },
+  {
+   "var": "p1s1",
+   "K": 20,
+   "correctas": 20,
+   "perdidos": 0,
+   "lat_med": 1083.5,
+   "lat_p95": 1824.6
+  },
+  {
+   "var": "p1s1",
+   "K": 40,
+   "correctas": 40,
+   "perdidos": 0,
+   "lat_med": 2080.4,
+   "lat_p95": 3695.2
+  },
+  {
+   "var": "p1s1",
+   "K": 80,
+   "correctas": 80,
+   "perdidos": 0,
+   "lat_med": 3975.3,
+   "lat_p95": 7253.1
+  }
+ ],
+ "fallos": {
+  "wifi_deteccion_ms": 34.33199999999914,
+  "wifi_reconexion_s": 4.351950000000002,
+  "wifi_corte_total_s": 14.351950000000002,
+  "tcp_deteccion": 15.95792,
+  "tcp_reconexion_s": 1.0949380000000009,
+  "wifi_reg_ok": "21/21",
+  "tcp_reg_ok": "18/18",
+  "wifi_joins": 2,
+  "primera_tel_tras_reconexion": "T,9,0,0,0",
+  "ultima_tel_antes": "T,8,0,255,255"
+ },
+ "arranque": [
+  [
+   1.548804,
+   "AT+UART_CUR=9600,8,1,0,0"
+  ],
+  [
+   1.60955,
+   "AT"
+  ],
+  [
+   1.631995,
+   "ATE0"
+  ],
+  [
+   1.656987,
+   "AT+CWMODE=1"
+  ],
+  [
+   1.68198,
+   "AT+CIPMUX=0"
+  ],
+  [
+   1.712253,
+   "AT+CIPRECVMODE=1"
+  ],
+  [
+   1.756536,
+   "AT+CWJAP=\"LAB-IOT\",\"poli2026\""
+  ],
+  [
+   3.791912,
+   "AT+CIFSR"
+  ],
+  [
+   3.913341,
+   "AT+CIPSTART=\"TCP\",\"iot-poli.local\",5000"
+  ],
+  [
+   3.963816,
+   "[TCP conectada]"
+  ]
+ ],
+ "arranque_hitos": {
+  "cambio_vel": 1.526524,
+  "modulo": 1.721667,
+  "wifi": 3.869213,
+  "tcp": 3.963816
+ },
+ "captura": {
+  "paquetes": 130,
+  "syn": 1,
+  "fin": 2,
+  "con_datos": 66,
+  "bytes_datos": 639,
+  "primeras": [
+   "1796321040.831009 IP 127.0.0.1.46124 > 127.0.0.1.5438: Flags [S], seq 2806480684, win 65495, options [mss 65495,sackOK,TS val 1597063336 ecr 0,nop,wscale 10], length 0",
+   "1796321040.831026 IP 127.0.0.1.5438 > 127.0.0.1.46124: Flags [S.], seq 4121355111, ack 2806480685, win 65483, options [mss 65495,sackOK,TS val 4140066376 ecr 1597063336,nop,wscale 10], length 0",
+   "1796321040.831055 IP 127.0.0.1.46124 > 127.0.0.1.5438: Flags [.], ack 1, win 64, options [nop,nop,TS val 1597063336 ecr 4140066376], length 0",
+   "1796321040.943724 IP 127.0.0.1.46124 > 127.0.0.1.5438: Flags [P.], seq 1:11, ack 1, win 64, options [nop,nop,TS val 1597063449 ecr 4140066376], length 10",
+   "1796321040.943748 IP 127.0.0.1.5438 > 127.0.0.1.46124: Flags [.], ack 11, win 64, options [nop,nop,TS val 4140066489 ecr 1597063449], length 0",
+   "1796321040.944172 IP 127.0.0.1.5438 > 127.0.0.1.46124: Flags [P.], seq 1:7, ack 11, win 64, options [nop,nop,TS val 4140066489 ecr 1597063449], length 6"
+  ],
+  "verifica": {
+   "comandos": 15,
+   "respuestas": 15,
+   "correctas": 15,
+   "perdidos": 0,
+   "inesperadas": 0,
+   "telemetrias": 18,
+   "acks": 18,
+   "lat_mediana_ms": 116.1,
+   "lat_p95_ms": 120.5,
+   "ej_perdidos": [],
+   "ej_inesperadas": []
+  }
+ }
+}
