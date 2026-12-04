@@ -1,0 +1,58 @@
+
+[TCP] conexión desde 192.168.4.23 hacia iot-poli.local:5000
+[arduino] <- T,1,0,0,0
+[servidor] -> ACK,1
+[arduino] <- T,2,0,0,0
+[servidor] -> ACK,2
+[servidor] -> V1
+[arduino] <- OK V=255 R=0
+[arduino] <- T,3,0,255,0
+[servidor] -> ACK,3
+[servidor] -> R1
+[arduino] <- OK V=255 R=255
+[servidor] -> V=128
+[arduino] <- OK V=128 R=255
+[arduino] <- T,4,0,128,255
+[servidor] -> ACK,4
+[servidor] -> R=64
+[arduino] <- OK V=128 R=64
+[arduino] <- T,5,0,128,64
+[servidor] -> ACK,5
+[servidor] -> STATUS
+[arduino] <- ST N=9 P=0 S=0
+[arduino] <- T,6,0,128,64
+[servidor] -> ACK,6
+[servidor] -> PING
+[arduino] <- PONG
+[servidor] -> ALL0
+[arduino] <- OK V=0 R=0
+[arduino] <- T,7,0,0,0
+[servidor] -> ACK,7
+[servidor] -> XYZ
+[arduino] <- ERR comando
+[arduino] <- T,8,0,0,0
+[servidor] -> ACK,8
+[servidor] -> V=300
+[arduino] <- ERR valor 0..255
+[arduino] <- T,9,0,0,0
+[servidor] -> ACK,9
+[servidor] -> ALL1
+[arduino] <- OK V=255 R=255
+[servidor] -> v0
+[arduino] <- OK V=0 R=255
+[arduino] <- T,10,0,0,255
+[servidor] -> ACK,10
+[servidor] -> R0
+[arduino] <- OK V=0 R=0
+[arduino] <- T,11,0,0,0
+[servidor] -> ACK,11
+[arduino] <- T,12,0,0,0
+[servidor] -> ACK,12
+[arduino] <- T,13,0,0,0
+[servidor] -> ACK,13
+[arduino] <- T,14,0,0,0
+[servidor] -> ACK,14
+[arduino] <- T,15,0,0,0
+[servidor] -> ACK,15
+[arduino] <- T,16,0,0,0
+[servidor] -> ACK,16

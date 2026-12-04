@@ -1,0 +1,28 @@
+Prueba en Wokwi con el firmware compilado con BAUD_ESP=115200 (misma velocidad de fábrica del ESP-01).
+El modelo recibe bien los comandos del UNO (sentido UNO -> ESP-01), pero el UNO no reconoce ninguna
+respuesta del modelo (sentido ESP-01 -> UNO) y nunca sale del estado de arranque.
+ESP-01 (modelo AT) listo: UART 115200 baudios, punto de acceso "LAB-IOT", servidor automático (prueba)
+[   0.004 s] Arduino: Entrega final: Arduino UNO + ESP-01
+[   0.300 s] ESP-01: arranque: ready
+[   0.505 s] ESP-01: CMD AT
+[   1.005 s] ESP-01: CMD AT
+[   1.505 s] Arduino: ESP a 115200: cambiando velocidad
+[   1.530 s] ESP-01: CMD AT+UART_CUR=115200,8,1,0,0
+[   1.530 s] ESP-01: UART -> 115200 baudios
+[   1.581 s] ESP-01: CMD AT
+[   1.585 s] ESP-01: CMD ATE0
+[   1.589 s] ESP-01: CMD AT+CWMODE=1
+[   1.593 s] ESP-01: CMD AT+CIPMUX=0
+[   2.593 s] Arduino: Modulo sin respuesta
+[   3.004 s] ESP-01: CMD AT
+[   3.503 s] ESP-01: CMD AT
+[   4.004 s] ESP-01: CMD AT
+[   4.504 s] Arduino: ESP a 115200: cambiando velocidad
+[   4.527 s] ESP-01: CMD AT+UART_CUR=115200,8,1,0,0
+[   4.527 s] ESP-01: UART -> 115200 baudios
+[   4.577 s] ESP-01: CMD AT
+[   4.581 s] ESP-01: CMD ATE0
+[   4.585 s] ESP-01: CMD AT+CWMODE=1
+[   4.589 s] ESP-01: CMD AT+CIPMUX=0
+[   5.589 s] Arduino: Modulo sin respuesta
+[   6.004 s] ESP-01: CMD AT
