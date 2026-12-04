@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Gabriel Andres Castillo Garcia",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 230, "left": 0, "attrs": {} },
+    { "type": "chip-esp01", "id": "esp1", "top": 60, "left": 230, "attrs": { "servidorAuto": "1", "wifi": "1", "servidor": "1", "baudInicial": "115200" } },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 60, "left": 400, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": 60, "left": 60, "attrs": { "color": "limegreen", "label": "Verde D5" } },
+    { "type": "wokwi-led", "id": "led2", "top": 60, "left": 120, "attrs": { "color": "red", "label": "Rojo D6" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 150, "left": 55, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 150, "left": 115, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp1:TX", "uno:2", "green", [] ],
+    [ "uno:3", "esp1:RX", "blue", [] ],
+    [ "esp1:VCC", "uno:3.3V", "red", [] ],
+    [ "esp1:CH_PD", "uno:3.3V", "red", [] ],
+    [ "esp1:GND", "uno:GND.1", "black", [] ],
+    [ "uno:1", "esp1:DBG", "orange", [] ],
+    [ "esp1:LINK_TX", "$serialMonitor:RX", "", [] ],
+    [ "esp1:LINK_RX", "$serialMonitor:TX", "", [] ],
+    [ "pot1:VCC", "uno:5V", "red", [] ],
+    [ "pot1:GND", "uno:GND.2", "black", [] ],
+    [ "pot1:SIG", "uno:A0", "violet", [] ],
+    [ "uno:5", "r1:2", "green", [] ],
+    [ "r1:1", "led1:A", "green", [] ],
+    [ "uno:6", "r2:2", "red", [] ],
+    [ "r2:1", "led2:A", "red", [] ],
+    [ "led1:C", "uno:GND.1", "black", [] ],
+    [ "led2:C", "uno:GND.1", "black", [] ]
+  ],
+  "serialMonitor": { "display": "always", "newline": "lf" },
+  "dependencies": {}
+}

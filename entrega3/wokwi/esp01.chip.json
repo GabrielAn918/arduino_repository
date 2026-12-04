@@ -1,0 +1,9 @@
+{
+  "name": "ESP-01 ESP8266 (modelo AT)",
+  "author": "Gabriel Andres Castillo Garcia",
+  "pins": ["GND", "TX", "CH_PD", "VCC", "RX", "", "DBG", "LINK_TX", "LINK_RX", "DBG_TX"],
+  "controls": [
+    { "id": "wifi", "label": "Punto de acceso Wi-Fi (1 = encendido)", "type": "range", "min": 0, "max": 1, "step": 1 },
+    { "id": "servidor", "label": "Servidor TCP (1 = disponible)", "type": "range", "min": 0, "max": 1, "step": 1 }
+  ]
+}
